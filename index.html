@@ -1,0 +1,135 @@
+﻿
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMarket — Автокөлік сату</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">AUTO<span>MARKET</span></a>
+
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#catalog">Көліктер</a>
+        <a href="#about">Біз туралы</a>
+        <a href="#contact">Байланыс</a>
+    </nav>
+
+    <button class="add-btn" onclick="openModal()">
+        + Көлік сату
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">СЕНІМДІ АВТОКӨЛІК НАРЫҒЫ</p>
+        <h1>ӨЗІҢЕ ЛАЙЫҚТЫ<br>КӨЛІКТІ ТАП!</h1>
+        <p>Автокөліктерді сатып ал және сат.
+           Барлығы бір платформада.</p>
+        <a href="#catalog" class="main-btn">Көліктерді қарау →</a>
+    </div>
+</section>
+
+<section class="catalog" id="catalog">
+
+    <div class="section-title">
+        <p>БІЗДІҢ КАТАЛОГ</p>
+        <h2>Сатылымдағы көліктер</h2>
+    </div>
+
+    <div class="filters">
+        <input type="text" id="search"
+               placeholder="Көлік атауын іздеу...">
+
+        <select id="brand">
+            <option value="">Барлық маркалар</option>
+            <option value="Toyota">Toyota</option>
+            <option value="BMW">BMW</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Hyundai">Hyundai</option>
+            <option value="Kia">Kia</option>
+        </select>
+
+        <select id="sort">
+            <option value="">Сұрыптау</option>
+            <option value="low">Арзаннан қымбатқа</option>
+            <option value="high">Қымбаттан арзанға</option>
+        </select>
+    </div>
+
+    <div class="car-grid" id="carGrid"></div>
+
+</section>
+
+<section class="about" id="about">
+    <div>
+        <p class="subtitle">AUTOMARKET</p>
+        <h2>Неліктен бізді таңдайды?</h2>
+        <p>
+            AutoMarket — автокөлікті сатып алу мен сатуды
+            жеңілдететін заманауи онлайн платформа.
+        </p>
+    </div>
+
+    <div class="advantages">
+        <div class="advantage">
+            <h3>01</h3>
+            <p>Кең таңдау</p>
+        </div>
+        <div class="advantage">
+            <h3>02</h3>
+            <p>Жылдам іздеу</p>
+        </div>
+        <div class="advantage">
+            <h3>03</h3>
+            <p>Ыңғайлы интерфейс</p>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>AUTO<span>MARKET</span></h2>
+    <p>Автокөлік сатып алу және сату платформасы</p>
+    <p>© 2026 AutoMarket. Барлық құқықтар қорғалған.</p>
+</footer>
+
+<!-- Көлік қосу терезесі -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+
+        <h2>Көлік қосу</h2>
+
+        <form id="carForm">
+            <input type="text" id="carName"
+                   placeholder="Көлік атауы" required>
+
+            <input type="text" id="carBrand"
+                   placeholder="Маркасы" required>
+
+            <input type="number" id="carYear"
+                   placeholder="Шыққан жылы" required>
+
+            <input type="number" id="carPrice"
+                   placeholder="Бағасы (₸)" required>
+
+            <input type="text" id="carImage"
+                   placeholder="Сурет сілтемесі (URL)" required>
+
+            <input type="text" id="carPhone"
+                   placeholder="Телефон нөмірі" required>
+
+            <button type="submit" class="main-btn">
+                Жариялау
+            </button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

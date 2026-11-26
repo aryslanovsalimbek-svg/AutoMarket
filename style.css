@@ -1,0 +1,393 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #111;
+}
+
+.header {
+    height: 80px;
+    background: #080808;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span, footer span {
+    color: #999;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+button {
+    cursor: pointer;
+}
+
+.add-btn {
+    background: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 550px;
+    background:
+        linear-gradient(90deg, #000 10%, #0009 60%, #0004),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600")
+        center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.subtitle) {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 15px 25px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #ccc;
+}
+
+.catalog {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #888;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    margin-top: 12px;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filters input,
+.filters select {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.car-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px #00000015;
+}
+
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 22px;
+}
+
+.car-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    color: #777;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.car-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.car-actions button,
+.car-actions a {
+    flex: 1;
+    text-align: center;
+    padding: 12px 5px;
+    border: none;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.car-actions .favorite {
+    flex: 0 0 45px;
+    background: #eee;
+    color: #111;
+    font-size: 18px;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    color: #777;
+}
+
+.about {
+    background: #111;
+    color: white;
+    padding: 90px 10%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #aaa;
+    line-height: 1.7;
+    max-width: 450px;
+}
+
+.advantages {
+    display: flex;
+    gap: 35px;
+}
+
+.advantage h3 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #050505;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #888;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000b;
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    margin-bottom: 25px;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 12px;
+    border: none;
+    background: none;
+    font-size: 30px;
+}
+
+#carForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#carForm input {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#carForm button {
+    width: 100%;
+}
+
+@media(max-width: 900px) {
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 600px) {
+    .header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    nav a {
+        white-space: nowrap;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .catalog {
+        padding: 60px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .advantages {
+        flex-wrap: wrap;
+    }
+}
